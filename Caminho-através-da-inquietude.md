@@ -1,0 +1,17 @@
+- Compositor:
+	- [[Yugo Sano Mani]]
+- Ano da obra:
+	- [[2017]]
+- Intérprete:
+	- [[Íris Soares Jorge]]
+	- [[Júlio Nogueira]]
+	- [[Fábio Simão]]
+	- [[Rubens Oliveira]]
+	- [[Leonardo Serrão]]
+- Instrumentação:
+	- [[Violino]]
+	- [[Contrabaixo]]
+	- [[Trompete]]
+	- [[Berimbau]]
+- Publicação:
+	- 10/09/2023
