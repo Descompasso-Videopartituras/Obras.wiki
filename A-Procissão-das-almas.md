@@ -1,0 +1,12 @@
+- Compositor:
+	- [[Homero Augusto]]
+- Ano da obra:
+	- [[2023]]
+- Intérprete:
+	- [[Laurent Camatte]]
+	- [[Clothilde Lacroix]]
+- Instrumentação:
+	- [[Viola]]
+	- [[Violoncelo]]
+- Publicação:
+	- 01/10/2023
